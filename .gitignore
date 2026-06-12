@@ -1,0 +1,6 @@
+node_modules
+dist
+.next
+.npm-cache
+.DS_Store
+*.local
